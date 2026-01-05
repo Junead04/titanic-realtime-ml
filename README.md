@@ -177,3 +177,7 @@ python realtime/producer.py
 ### Step 5 (Optional): Run Streamlit UI
 ```bash```
 streamlit run app.py
+
+##  Project Demo Video
+👉 Watch the complete project walkthrough here: 
+https://www.youtube.com/watch?v=cRkTiOG0qGY&t=59s
